@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创业兴衰录</title>
+<meta name="claude:search" content="创业模拟游戏与公司兴衰百科：玩家创立一家虚拟初创公司，按季度做决策，经历融资、扩张、危机，直到上市、被收购或倒闭。附 30 多家真实公司从创立至今的详细时间轴（Apple、Amazon、Netflix、台积电、Nokia、Theranos、WeWork、FTX 等）、17 种会毁掉公司的致命错误，以及从构想到 IPO 的完整创业流程。Wes Anderson 电影式的粉红、粉蓝、芥末黄与酒红配色，对称居中的复古排版，像一本可以玩的创业教科书或商业模拟游戏。">
+<meta name="description" content="创业模拟游戏＋公司兴衰百科：亲自经营一家虚拟初创公司，从构想、融资到上市或倒闭；阅读 33 家真实公司从创立至今的完整故事，认识 17 种会毁掉公司的致命错误。">
+<meta property="og:title" content="创业兴衰录：模拟创业，看懂公司的生与死">
+<meta property="og:description" content="亲自经营一家虚拟初创公司，并阅读 Apple、台积电、Nokia、Theranos、FTX 等 33 家公司的兴衰故事。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f3c5c8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=3">
+</head>
+<body>
+<header class="top">
+  <nav class="tabs l" aria-label="主要页面"><a href="#sim" data-v="sim">模拟创业</a><a href="#stories" data-v="stories">公司故事</a></nav>
+  <a class="brand" href="#sim"><small>A CHRONICLE OF RISE &amp; FALL</small><b>创业兴衰录</b></a>
+  <nav class="tabs r" aria-label="学习资料"><a href="#mistakes" data-v="mistakes">致命错误</a><a href="#journey" data-v="journey">创业全流程</a></nav>
+</header>
+
+<main>
+  <section id="v-sim" class="view"><p class="boot">正在加载模拟器…</p></section>
+  <section id="v-stories" class="view" hidden></section>
+  <section id="v-story" class="view" hidden></section>
+  <section id="v-mistakes" class="view" hidden></section>
+  <section id="v-journey" class="view" hidden></section>
+</main>
+
+<footer class="foot band">
+  <span class="cap">THE END · 创业兴衰录</span>
+  <p style="margin:0 auto;max-width:46em">公司历史整理自公开报道、财报与法院记录，金额与日期为约数；模拟器中的事件为虚构情境，数值模型为教学简化。内容仅供学习，不构成投资建议。</p>
+</footer>
+
+<div id="modal" class="modal" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+
+<script src="data/companies-a.js?v=3"></script>
+<script src="data/companies-b.js?v=3"></script>
+<script src="data/companies-c.js?v=3"></script>
+<script src="data/companies-d.js?v=3"></script>
+<script src="data/companies-e.js?v=3"></script>
+<script src="data/companies-f.js?v=3"></script>
+<script src="data/mistakes.js?v=3"></script>
+<script src="data/journey.js?v=3"></script>
+<script src="data/events-a.js?v=3"></script>
+<script src="data/events-b.js?v=3"></script>
+<script src="data/events-c.js?v=3"></script>
+<script src="js/sim.js?v=3"></script>
+<script src="js/ui.js?v=3"></script>
+</body>
+</html>
