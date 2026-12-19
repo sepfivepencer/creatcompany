@@ -4,22 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>创业兴衰录</title>
-<meta name="claude:search" content="创业模拟游戏与公司兴衰百科：玩家创立一家虚拟初创公司，按季度做决策，经历融资、扩张、危机，直到上市、被收购或倒闭。附 30 多家真实公司从创立至今的详细时间轴（Apple、Amazon、Netflix、台积电、Nokia、Theranos、WeWork、FTX 等）、17 种会毁掉公司的致命错误，以及从构想到 IPO 的完整创业流程。Wes Anderson 电影式的粉红、粉蓝、芥末黄与酒红配色，对称居中的复古排版，像一本可以玩的创业教科书或商业模拟游戏。">
+<meta name="claude:search" content="创业模拟游戏与公司兴衰百科：玩家创立一家虚拟初创公司，按季度做决策，经历融资、扩张、危机，直到上市、被收购或倒闭。附 30 多家真实公司从创立至今的详细时间轴（Apple、Amazon、Netflix、台积电、Nokia、Theranos、WeWork、FTX 等）、17 种会毁掉公司的致命错误，以及从构想到 IPO 的完整创业流程。采用 Google Material 3 风格：白底、Google 蓝、圆角卡片、彩色几何图形与 Material 图标，标题用圆润粗壮的招牌字体，手机上有底部导航栏，像一本可以玩的创业教科书或商业模拟游戏。">
 <meta name="description" content="创业模拟游戏＋公司兴衰百科：亲自经营一家虚拟初创公司，从构想、融资到上市或倒闭；阅读 33 家真实公司从创立至今的完整故事，认识 17 种会毁掉公司的致命错误。">
 <meta property="og:title" content="创业兴衰录：模拟创业，看懂公司的生与死">
 <meta property="og:description" content="亲自经营一家虚拟初创公司，并阅读 Apple、台积电、Nokia、Theranos、FTX 等 33 家公司的兴衰故事。">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#f3c5c8">
+<meta name="theme-color" content="#f8fafd">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=4">
+<!-- 思源黑体来自 Google Fonts；打不开时自动改用系统中文字体。图标与标题字体放在本站 fonts/ -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css?v=6">
+<link rel="stylesheet" href="app.css?v=6">
 </head>
 <body>
-<header class="top">
-  <nav class="tabs l" aria-label="主要页面"><a href="#sim" data-v="sim">模拟创业</a><a href="#stories" data-v="stories">公司故事</a></nav>
-  <a class="brand" href="#sim"><small>A CHRONICLE OF RISE &amp; FALL</small><b>创业兴衰录</b></a>
-  <nav class="tabs r" aria-label="学习资料"><a href="#mistakes" data-v="mistakes">致命错误</a><a href="#journey" data-v="journey">创业全流程</a></nav>
+<header class="appbar" id="appbar">
+  <a class="logo" href="#sim"><span class="logo-mark"><span class="ms fill">rocket_launch</span></span>创业兴衰录</a>
+  <nav class="nav" aria-label="主要页面">
+    <a href="#sim" data-v="sim"><span class="ms">rocket_launch</span>模拟创业</a>
+    <a href="#stories" data-v="stories"><span class="ms">auto_stories</span>公司故事</a>
+    <a href="#mistakes" data-v="mistakes"><span class="ms">dangerous</span>致命错误</a>
+    <a href="#journey" data-v="journey"><span class="ms">route</span>创业全流程</a>
+  </nav>
+  <a class="icon-btn" href="#stories" aria-label="搜索公司" data-act="search"><span class="ms">search</span></a>
 </header>
 
 <main>
@@ -30,25 +37,29 @@
   <section id="v-journey" class="view" hidden></section>
 </main>
 
-<footer class="foot band">
-  <span class="cap">THE END · 创业兴衰录</span>
-  <p style="margin:0 auto;max-width:46em">公司历史整理自公开报道、财报与法院记录，金额与日期为约数；模拟器中的事件为虚构情境，数值模型为教学简化。内容仅供学习，不构成投资建议。</p>
-</footer>
+<footer class="foot"><span><b>创业兴衰录</b> · 用一场模拟，看懂公司的生与死</span><span>公司历史整理自公开报道、财报与法院记录，金额与日期为约数；模拟器中的事件为虚构情境，数值模型为教学简化。内容仅供学习，不构成投资建议。</span></footer>
+
+<nav class="navbar" aria-label="主要页面">
+  <a href="#sim" data-v="sim"><i><span class="ms">rocket_launch</span></i>模拟创业</a>
+  <a href="#stories" data-v="stories"><i><span class="ms">auto_stories</span></i>公司故事</a>
+  <a href="#mistakes" data-v="mistakes"><i><span class="ms">dangerous</span></i>致命错误</a>
+  <a href="#journey" data-v="journey"><i><span class="ms">route</span></i>全流程</a>
+</nav>
 
 <div id="modal" class="modal" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
 
-<script src="data/companies-a.js?v=4"></script>
-<script src="data/companies-b.js?v=4"></script>
-<script src="data/companies-c.js?v=4"></script>
-<script src="data/companies-d.js?v=4"></script>
-<script src="data/companies-e.js?v=4"></script>
-<script src="data/companies-f.js?v=4"></script>
-<script src="data/mistakes.js?v=4"></script>
-<script src="data/journey.js?v=4"></script>
-<script src="data/events-a.js?v=4"></script>
-<script src="data/events-b.js?v=4"></script>
-<script src="data/events-c.js?v=4"></script>
-<script src="js/sim.js?v=4"></script>
-<script src="js/ui.js?v=4"></script>
+<script src="data/companies-a.js?v=6"></script>
+<script src="data/companies-b.js?v=6"></script>
+<script src="data/companies-c.js?v=6"></script>
+<script src="data/companies-d.js?v=6"></script>
+<script src="data/companies-e.js?v=6"></script>
+<script src="data/companies-f.js?v=6"></script>
+<script src="data/mistakes.js?v=6"></script>
+<script src="data/journey.js?v=6"></script>
+<script src="data/events-a.js?v=6"></script>
+<script src="data/events-b.js?v=6"></script>
+<script src="data/events-c.js?v=6"></script>
+<script src="js/sim.js?v=6"></script>
+<script src="js/ui.js?v=6"></script>
 </body>
 </html>

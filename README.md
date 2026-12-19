@@ -44,7 +44,11 @@ python3 -m http.server 8765
 
 建议同时在 GitHub 账号的 **Settings → Pages** 验证你的网域，避免网域被他人的 repository 冒用。
 
-更新内容后，若想让浏览器立刻加载新版文件，可把 `index.html` 中的 `?v=3` 改成新的数字。
+更新内容后，若想让浏览器立刻加载新版文件，可把 `index.html` 中的 `?v=6` 改成新的数字。
+
+## 设计与字体
+
+界面采用 Google Material 3 风格。标题字体是站酷庆科黄油体，英文与数字用 Nunito，图标用 Material Symbols Rounded；这三者的字体文件都放在 `fonts/`，由本站直接提供，在打不开 Google 的地区也能正常显示。正文中文优先用思源黑体（来自 Google Fonts），载入失败时改用系统中文字体。字体授权：站酷庆科黄油体、Nunito 为 SIL OFL，Material Symbols 为 Apache 2.0。
 
 ## 数据说明
 
